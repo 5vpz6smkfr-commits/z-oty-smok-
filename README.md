@@ -1,1 +1,1 @@
-# z-oty-smok-
+# złoty-smok-
